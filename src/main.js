@@ -45,7 +45,7 @@ function handleSearch(event) {
     event.currentTarget.reset();
 })
   .catch(error => {
-    iziToast.Toast.error({
+    iziToast.error({
       message: 'Something went wrong. Please try again later.',
       position: 'topRight',
     })
